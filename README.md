@@ -72,5 +72,97 @@ This project establishes a predictive framework that accounts for receptor flexi
 * **Version Control:** All source code, analysis pipelines, and structural files will be stored in a **private GitHub repository** to ensure transparency and reproducibility.
 * **Supervision:** The project is supervised by **Dr. Bolorunduro**. Olatunbosun will report all progress directly to her.
 * **Final Review:** Dr. Bolorunduro will conduct the final review of the research manuscript draft before submission.
+
+
+
+
+# FESIP-EDC-Computational-Toxicology-Project
+
+> **Evaluating the Impacts of Endocrine Disrupting Chemicals on Nuclear Receptors via In Silico Characterization and Predictive Toxicological Modeling within a One Health System.**
+
+---
+
+## 🔬 Background
+Endocrine disrupting chemicals (EDCs) are defined by the World Health Organization as exogenous substances or mixtures that alter endocrine system function, resulting in adverse health effects in an intact organism, its progeny, or subpopulations. These pervasive environmental pollutants encompass a diverse array of compounds, including industrial plasticizers such as Bisphenol A and phthalates, persistent organic pollutants like polychlorinated biphenyls, per- and polyfluoroalkyl substances, and agricultural pesticides such as atrazine. These substances disrupt hormone homeostasis by interfering with hormone synthesis, transport, and receptor binding. 
+
+The pathological impact of these chemicals centers on the modulation of the nuclear receptor (NR) superfamily, a group of ligand-activated transcription factors. These compounds function as structural mimics (agonists) or competitive inhibitors, binding to the ligand-binding domains of these receptors to initiate or block transcriptional activity.
+
+Recent advances in *in silico* and experimental characterization have provided critical insights into how persistent EDCs interact with human nuclear receptors, highlighting the urgent need for computational integration in toxicology. Canonical steroid receptors, including estrogen receptors and the androgen receptor, are primary targets for EDC interference, alongside metabolic sensors such as the peroxisome proliferator-activated receptors. Furthermore, xenobiotic-sensing receptors, specifically the pregnane X receptor and the constitutive androstane receptor, as well as environmental toxin sensors like the aryl hydrocarbon receptor, are frequently perturbed by these contaminants. 
+
+Interference with these receptors disrupts transcriptional output across multiple signaling networks simultaneously, a process that is highly conserved across human and animal species. Despite substantial advancements in characterizing individual endocrine disruptors, the current research landscape remains fragmented, often aggregated within disciplinary boundaries. A comprehensive One Health approach requires moving beyond single-species models to assess how environmental contaminants interact with nuclear receptor orthologs across diverse vertebrate taxa.
+
+---
+
+## 💡 Hypothesis
+The integration of machine learning classification with multi-site molecular docking and comparative cross-species analysis allows for the accurate prediction of hazard profiles for endocrine disrupting chemicals in both human and animal models, providing a comprehensive assessment that transcends individual species and binding site limitations.
+
+## 🎯 Aim
+This project establishes a predictive framework that accounts for receptor flexibility, additional allosteric regulation, and cross-species conservation to characterize the toxicological potential of endocrine disrupting chemicals.
+
+## 📌 Objectives
+* To construct a data pipeline that extracts structural data for human and animal nuclear receptor orthologs from public databases for comparative cross-species assessment.
+* To develop a Random Forest classifier that provides predictive hazard assessment for EDCs based on their structural features.
+* To implement a dual-site docking protocol that maps both orthosteric and allosteric binding landscapes to understand receptor activation.
+* To integrate ADMET properties and chemical descriptors as predictive features to account for factors like bioaccumulation and metabolic persistence of EDCs.
+* To synthesize computational data into a unified hazard profile that characterizes the toxicological risk of EDC entities across vertebrate species.
+
+---
+
+## 🧪 Research Methodology
+The research follows a three-phase computational workflow conducted over a twelve-week period.
+
+### Phase 1: Data Curation & Preparation (Weeks 1–3)
+* **Environment:** Python 3.10 via Miniconda 24.1; implementation in Jupyter Notebook 7.0.
+* **Data Sources:** Chemical and bioactivity data curated from ChEMBL and ToxCast.
+* **Dataset:** 300 - 500 known or suspected EDCs (plasticizers, pesticides, POPs).
+* **Molecular Targets:** >7 nuclear receptors (ERα, ERβ, AR, TR, AHR, PPARγ, PXR, CAR).
+* **Species:** Human (*Homo sapiens*), mouse (*Mus musculus*), and zebrafish (*Danio rerio*).
+* **Structures:** 3D structures retrieved from PDB; AlphaFold models used for missing orthologs.
+* **Descriptors:** Generated using RDKit (2025.09.6) and DeepChem (2.8.1) for feature matrix construction.
+
+### Phase 2: Predictive Modeling (Weeks 4–7)
+* **Library:** Scikit-learn (1.4).
+* **Classifier:** Random Forest implemented to predict toxicological hazard potential.
+* **EDA:** Analysis using Pandas and Seaborn, including correlation heatmaps for bioaccumulation indicators.
+* **Training:** Scaffold-based data split with k-fold cross-validation to prevent overfitting.
+* **Evaluation:** Metrics include Accuracy, Precision, Recall, F1-score, and ROC–AUC.
+
+### Phase 3: Molecular Docking (Weeks 8–10)
+* **Preparation:** Ligand optimization via BIOVIA Discovery Studio or Meeko; standardized to PDBQT format.
+* **Simulation:** Dual-grid docking using AutoDock Vina (1.2.5) to evaluate orthosteric and allosteric interactions.
+* **Visualization:** High-resolution 3D binding models and interaction diagrams generated in PyMOL (3.1).
+
+---
+
+## 📈 Final Stage: Integrated Hazard Synthesis (Weeks 11–12)
+Generation of an integrated hazard profile for each evaluated EDC. This composite classification synthesizes:
+1. **Machine Learning Toxicity Predictions** (Random Forest).
+2. **Molecular Docking Affinity Scores** (Receptor-binding potential).
+3. **ADMET-derived Descriptors** (stability, bioaccumulation, persistence).
+
+The result is a comparative hazard ranking that prioritizes chemicals with the highest potential for cross-species nuclear receptor perturbation.
+
+---
+
+## ✨ Significance & Expected Outcomes
+* **Outcome:** A validated pipeline and a prioritized inventory of chemical entities with high potential for cross-species endocrine disruption.
+* **3Rs Support:** Advances chemical risk assessment supporting the **Replacement, Reduction, and Refinement** of animal research as mandated by the Animal Welfare Act.
+* **One Health:** Provides a scalable digital framework for protecting shared environmental health.
+
+---
+
+## 🛠 Project Management & Data Standards
+* **Version Control:** Source code and pipelines maintained in a private GitHub repository.
+* **Supervision:** Lead researcher Olatunbosun Agunbiade reports to supervisor Dr. Bolorunduro.
+* **Review:** Final manuscript draft reviewed by Dr. Bolorunduro before submission.
+* **Storage:** Datasets stored in CSV format; visualizations as high-resolution PDF/PNG.
+
+---
+
+## 📚 Selected References
+* World Health Organization. State of the science of endocrine disrupting chemicals - 2012.
+* Zorn KM, et al. Machine learning models for estrogen receptor bioactivity. Environ Sci Technol. 2020.
+* Eberhardt J, et al. AutoDock Vina 1.2.0. J Chem Inf Model. 2021.
+* USDA. Animal Welfare Act and Regulations. 2024.
 * **Storage Formats:** All datasets (chemical libraries, descriptor matrices, ML outputs) will be stored in **CSV** format.
 * **Visual Standards:** Plots and interaction figures will be rendered as high-resolution **PDF and PNG** images using Matplotlib and Seaborn.
