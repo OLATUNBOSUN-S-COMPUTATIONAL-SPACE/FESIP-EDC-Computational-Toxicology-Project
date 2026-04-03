@@ -1,0 +1,5 @@
+deepchem==2.8.1
+tensorflow==2.15.0
+meeko==0.5
+biopython==1.83
+plotly==5.19.0
