@@ -164,5 +164,56 @@ The result is a comparative hazard ranking that prioritizes chemicals with the h
 * Zorn KM, et al. Machine learning models for estrogen receptor bioactivity. Environ Sci Technol. 2020.
 * Eberhardt J, et al. AutoDock Vina 1.2.0. J Chem Inf Model. 2021.
 * USDA. Animal Welfare Act and Regulations. 2024.
+
+
+# 🛠️ Computational Tools & Software Suite
+
+This README outlines the integrated computational stack for the **FESIP Project**. The workflow is optimized for high-throughput toxicological screening, machine learning, and multi-species structural analysis using the latest Python standards.
+
+---
+
+## 1. Programming & Environment Management
+All computational tasks are executed within a standardized, version-controlled environment to ensure reproducibility and performance.
+
+* **Python (3.10+):** The primary programming language utilized for data processing, feature engineering, and model development, leveraging modern syntax and type hinting.
+* **Miniconda (24.1):** Used for robust environment configuration and package management to maintain consistent library versions across the research team.
+* **Jupyter Notebook (7.0):** The primary interactive development environment for implementing analysis pipelines and performing exploratory data analysis (EDA).
+* **Private GitHub Repository:** Serves as the central host for version control of all source code, Jupyter notebooks, and analysis pipelines.
+
+---
+
+## 2. Cheminformatics & Data Curation
+These tools are utilized in **Phase 1** to assemble the chemical library and generate the initial feature matrix.
+
+* **RDKit (2025.09.6):** A state-of-the-art cheminformatics toolkit used to generate molecular descriptors and structural features from the curated EDC dataset.
+* **DeepChem (2.8.1):** Employed to derive ADMET-related descriptors and construct the feature matrix required for subsequent predictive modeling.
+* **ChEMBL & ToxCast:** Public bioactivity and chemical repositories used to curate the standardized dataset of 300–500 known or suspected EDCs.
+
+---
+
+## 3. Machine Learning & Statistical Analysis
+Tools utilized in **Phase 2** for building the Random Forest classifier and evaluating predictive reliability.
+
+* **Scikit-learn (1.4):** The core machine learning library used to implement the Random Forest classifier and perform advanced scaffold-based data splitting.
+* **Pandas (2.2):** High-performance library used for data manipulation, cleaning, and exploratory data analysis.
+* **Seaborn (0.13) & Matplotlib (3.9):** Visualization libraries used to generate correlation heatmaps, model performance curves, and statistical plots.
+
+---
+
+## 4. Structural Biology & Molecular Docking
+Specialized software for **Phase 3** to evaluate orthosteric and allosteric binding interactions.
+
+* **Protein Data Bank (PDB):** The primary structural repository for retrieving experimentally resolved 3D structures of nuclear receptor orthologs.
+* **AlphaFold Protein Structure Database:** Provides high-confidence predicted models for receptor orthologs where experimental structures are currently unavailable.
+* **BIOVIA Discovery Studio (24.0) / Meeko (0.5):** Utilized for ligand geometry optimization, standardization of protonation states, and conversion to PDBQT format.
+* **AutoDock Vina (1.2.5):** The core simulation engine for dual-grid molecular docking to assess ligand–receptor binding stability and affinity.
+* **PyMOL (3.1):** A molecular visualization system used for detailed interaction analysis, electrostatic surface representation, and rendering 3D binding models.
+
+---
+
+## 📂 Data Storage & Visualization Standards
+* **Datasets:** All curated chemical libraries, descriptor matrices, and ML outputs are stored in **CSV** format for cross-platform compatibility and ease of use in Excel.
+* **Visualizations:** Statistical plots and molecular interaction figures are rendered as high-resolution **PDF** and **PNG** images for manuscript publication.
+* **Transparency:** Detailed logs of methods and archived visualizations are maintained in supplementary materials to ensure full research reproducibility.
 * **Storage Formats:** All datasets (chemical libraries, descriptor matrices, ML outputs) will be stored in **CSV** format.
 * **Visual Standards:** Plots and interaction figures will be rendered as high-resolution **PDF and PNG** images using Matplotlib and Seaborn.
