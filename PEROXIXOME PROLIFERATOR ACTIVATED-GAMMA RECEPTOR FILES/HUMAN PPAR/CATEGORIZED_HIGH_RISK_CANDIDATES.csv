@@ -1,0 +1,9 @@
+Clean_SMILES,NR_PPAR_gamma_Risk_Prob,Activity_Class,Category
+Cc1oc(-c2ccc(F)cc2)nc1CCOc1ccc(C[C@H](Nc2ccccc2C(=O)c2ccccc2)C(=O)O)cc1,0.83,1,Other/Potential_Novel
+Cc1oc(-c2ccccc2)nc1CCOc1ccc(C[C@H](Nc2ccccc2C(=O)c2ccccc2)C(=O)O)cc1,0.83,1,Other/Potential_Novel
+Cc1oc(-c2ccncc2)nc1CCOc1ccc(C[C@H](Nc2ccccc2C(=O)c2ccccc2)C(=O)O)cc1,0.82,1,Other/Potential_Novel
+CCc1oc2ccccc2c1C(=O)c1cc(Br)c(O)c(Br)c1,0.81,1,Halogenated_Aromatic
+Cc1oc(-c2ccccc2)nc1CCOc1ccc(CC(Nc2ccccc2C(=O)c2ccc(C(=O)O)cc2)C(=O)O)cc1,0.81,1,Other/Potential_Novel
+COc1ccc(-c2nc(CCOc3ccc(C[C@H](Nc4ccccc4C(=O)c4ccccc4)C(=O)O)cc3)c(C)o2)cc1,0.81,1,Other/Potential_Novel
+Cc1oc(-c2ccccc2)nc1CCOc1ccc(CC(Nc2ccccc2C(=O)c2ccncc2)C(=O)O)cc1,0.81,1,Other/Potential_Novel
+Cc1oc(-c2ccccc2)nc1CCOc1ccc(CC(Nc2ccccc2C(=O)c2cccc(CO)c2)C(=O)O)cc1,0.81,1,Other/Potential_Novel
